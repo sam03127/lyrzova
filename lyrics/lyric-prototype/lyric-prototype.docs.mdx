@@ -1,0 +1,40 @@
+---
+description: 'Search song lyrics and sync animated words with an external music player.'
+labels: ['app', 'react']
+---
+
+LYRZOVA is a React application for searching timed lyrics, opening a song in Spotify, Apple Music, or YouTube, and manually syncing the animation. Lyrics can also be pasted or uploaded as LRC/plain text. A built-in demo remains available to preview the styles.
+
+The lyric display uses cinematic typography, timestamped word reveals, and a silver fill that progresses across the letter shapes as each word is sung. Active text receives a restrained glyph-shaped glow; lyrics, backgrounds, and the camera do not shake to a fabricated beat. Use the **Fullscreen** button on any display to expand that lyric canvas; press **Esc** or **Exit fullscreen** to return.
+
+Lyric playback uses a WebGL particle field as its background. Its 360 softly glowing dots drift, twinkle, respond gently to pointer movement, and follow the active lyrics with word-progress motion and mood-based colors. The same background is used in fullscreen, and a static CSS fallback appears if WebGL is unavailable. Promo Studio retains its separate visual environments.
+
+The five added lyric styles—Stack, Rise, Pop, Karaoke, and Scatter—preserve the existing word timestamps. Six WebGL 3D styles—Roller, Slice, Orbit, Shockwave, Glass, and Stack—also preserve timing and reuse their renderer and recent word textures across line changes. Eleven optional SVG/CSS music visualizers remain available.
+
+The viewport edge light offers sixteen visual treatments. The default flow moves continuously; Music Sync also swells its glow on bass onsets after the user enables local tab-audio sharing. Matched album artwork appears as a full-stage opening card before playback, fades to a small corner thumbnail as playback starts, and remains in the player bar. Cassette, CD, and neon player skins reuse the existing playback controls. Optional cards show playback details, a local clock, weather, and browser-reported device/storage estimates. Weather requests require a deliberate location action; coordinates are rounded before being sent to Open-Meteo.
+
+Profiles are stored in the current browser and can be applied manually or scheduled by time of day. Browsers cannot detect which other desktop app is focused, draw on the operating-system taskbar, report total system disk usage, or place overlays on physical monitors; display toggles create previews inside this page.
+
+Lyric Settings → Typeface and automatic stanza rotation use Thin Editorial, Midate, Matcha Style, Lemon Burst, Tropi Land, Heyam, Workforce Combine, and Moduley. Promo Studio retains its full typeface list.
+
+When a lyric track is active—including the built-in animation preview—Stanza Adaptive rotates through typefaces, distinct font color palettes, and animation treatments at stanza boundaries. The particle field follows active-word progress and lyric mood. The selected Stack, Rise, Pop, Karaoke, Scatter, or Constellation style remains selected.
+
+Choose **Constellation** from Styles to arrange timestamped lyric words across the scene. Curved SVG connections are positioned from measured word bounds, stop clear of other words, and reveal as their lyrics are sung. A single small symbol may appear beside a word when its meaning matches a lightweight lyric keyword map. The scene crossfades adjacent lines, adapts to narrow screens and fullscreen, and respects reduced-motion preferences.
+
+Visual accents follow the existing playback clock and lyric timestamps. Optional audio response requires the user to share a browser tab with audio; the app analyzes smoothed amplitude, frequency bands, and bass onsets locally and does not record or transmit audio. The built-in animation preview is silent and cannot drive beat motion. Lyrics and controls remain stationary while the edge light flows and its glow swells with shared audio.
+
+The **Promo Studio** mode creates landscape 16:9 promotional visuals with selectable cinematic looks, editable copy, responsive typography and motion controls, a four-scene timeline, curated 3D tube environments, and 1280×720 or 1920×1080 PNG export. PNG export captures a still frame; MP4 rendering is not implemented and is not offered.
+
+## Run the application
+
+Import the app and add the following config to your workspace.jsonc:
+
+```
+bit use lyric-prototype 
+```
+
+To run the app locally, run:
+
+```
+bit run lyric-prototype 
+```

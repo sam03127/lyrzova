@@ -1,0 +1,15 @@
+node_modules/
+.bit/
+.tmp/
+.history
+.vscode/
+.mcp.json
+.env
+.env.*
+!.env.example
+*.local
+*.log
+dist/
+coverage/
+Thumbs.db
+.DS_Store
